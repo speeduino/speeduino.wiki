@@ -1,0 +1,1 @@
+![Schematic](https://raw.github.com/noisymime/Kartduino/master/reference/schematic%200.1.png)
