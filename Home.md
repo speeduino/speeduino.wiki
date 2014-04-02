@@ -1,1 +1,3 @@
-Welcome to the Kartduino wiki!
+Welcome to the Speeduino wiki!
+
+* Compiling and installing firmware
