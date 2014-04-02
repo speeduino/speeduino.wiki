@@ -1,0 +1,1 @@
+This page will show you how to connect to TunerStudio for the first time after you've uploaded the firmware to your arduino
