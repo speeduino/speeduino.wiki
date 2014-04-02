@@ -3,7 +3,8 @@ With the goal of maximum simplicity in mind, the process of compiling and instal
 # Requirements
 * A Windows, Mac or linux PC
 * [The Arduino IDE](http://arduino.cc/en/Main/Software). Current target platform is the 1.0.x series IDE, however compatibility with the 1.5.x series should be OK. 
-* A copy of the latest Speeduino codebase. Using git to clone the repo is recommended as you can get updates easily, however you can also download a point in time snapshot at: [https://github.com/noisymime/speeduino/archive/master.zip](https://github.com/noisymime/speeduino/archive/master.zip)
+* A copy of the latest Speeduino codebase. Using git to clone the repo is recommended as you can get updates easily, however you can also download a  at: [point in time snapshot ZIP](https://github.com/noisymime/speeduino/archive/master.zip) if you'd prefer
+* Recommended: A copy of [TunerStudio](http://www.tunerstudio.com/index.php/downloads) to test that the firmware has uploaded successfully
 
 # Compiling the firmware
 * Once the IDE is installed, you will need to copy the digitalIOPerformance library from the speeduino 'libs' directory into the Arduino libraries directory. 
