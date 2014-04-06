@@ -7,9 +7,9 @@ With the goal of maximum simplicity in mind, the process of compiling and instal
 * Recommended: A copy of [TunerStudio](http://www.tunerstudio.com/index.php/downloads) to test that the firmware has uploaded successfully
 
 # Compiling the firmware
-* Once the IDE is installed, you will need to copy the digitalIOPerformance library from the speeduino 'libs' directory into the Arduino libraries directory. 
-On Windows this is: My Documents\Arduino\libraries
-On Mac this is: Documents/Arduino/libraries/
+* Once the IDE is installed, you will need to copy the digitalIOPerformance library from the speeduino 'libs' directory into the Arduino libraries directory. You will need to copy the entire digitalIOPerformance folder to this location.
+    * On Windows this is: My Documents\Arduino\libraries
+    * On Mac this is: Documents/Arduino/libraries/
 * Start the IDE, select File->Open, navigate to the location you downloaded Speeduino to and open this.
 * Set the board type: Tools->Board->Arduino Mega 2560 or Mega ADK (This is the only board currently supported)
 * Click the 'Verify' icon in the top left corner (Looks like a tick)
