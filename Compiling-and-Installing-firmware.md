@@ -14,6 +14,19 @@ With the goal of maximum simplicity in mind, the process of compiling and instal
 * Set the board type: Tools->Board->Arduino Mega 2560 or Mega ADK (This is the only board currently supported)
 * Click the 'Verify' icon in the top left corner (Looks like a tick)
 At this point you should have a compiled firmware! If you experience a problem during the compile, see the Troubleshooting section below
+## Optional
+If you are using the Arduino 1.5 IDE (Or newer), there is an option available for changing the compiler optimisation level. By default, the IDE uses the -Os compile option, which focusses on producing small binaries. As the size of the speeduino code is not an issue but speed is, changing this to -O3 produces better results (Approximately 20% faster, with a 40% larger sketch size)
+To do this, you need to edit the platform.txt file:
+* Make sure the Arduino IDE isn't running
+* Open the platform.txt file which is in the following locations:
+    * On Windows: 
+    * On Mac: /Applications/Arduino/Contents/Resources/Java/hardware/arduino/avr/
+    * On Linux: 
+* On the following 3 entries, change the Os to be O3:
+    * compiler.c.flags
+    * compiler.c.elf.flags
+    * compiler.cpp.flags
+* Save the file and restart the Arduino IDE
 
 # Installing
 Once you've successfully compiled the firmware, installation on the board is trivial.
