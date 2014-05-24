@@ -5,3 +5,4 @@ The following pages are all Works in Progress as the project develops
 * [Recommended hardware](https://github.com/noisymime/speeduino/wiki/Recommended-hardware) - Explains the types of sensors, injectors, coils etc that the project is targetting
 * [V0.1 Board](https://github.com/noisymime/speeduino/wiki/V0.1-board) - Details about the initial board design, including components etc
 * [Development Roadmap](https://github.com/noisymime/speeduino/wiki/Development-Roadmap)
+* [Demos](https://github.com/noisymime/speeduino/wiki/Demos)
