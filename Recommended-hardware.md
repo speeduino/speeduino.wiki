@@ -5,6 +5,11 @@
 
 ## MAP (Manifold Pressure)
 
+## Temperature Sensors (CLT and IAT)
+Any standard 2-wire thermistor sensor can be used for these functions. Calibration of these sensors can be performed through the Tools menu in TunerStudio. 
+
+Note that the V0.1 board does not have a bias resistor for the voltage divider circuit. The value for this resistor can be altered in the calibration dialog. 
+
 # Outputs
 ## Injectors
 The drivers on the V0.1 
