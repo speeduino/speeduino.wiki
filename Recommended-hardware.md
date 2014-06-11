@@ -1,12 +1,16 @@
 # Inputs
 ## Crank sensor
+This is arguably the most important sensor for Speeduino to function correctly. The signal going to the arduino needs to be a 0v-5v square wave series of pulses representing teeth on a wheel running at crank (or cam) speed. This wheel must have a 'missing' tooth in order to provide position information as well as the engine RPM. Tested wheels currently are 4-1, 12-1 and 36-1. 60-2 wheels may also work, but have not been tested. 
+
+A VR sensor can be used, however as the v0.1 board does not contain any sort of conditioner, an external module will be needed. The JBPerf dual VR conditioner (http://forum.jbperf.com/viewtopic.php?f=6&t=1089) has been tested to work, however any similar module that outputs a 0v-5v square wave should work fine. 
 
 ## TPS
+TPS sensor must be of the 3 wire potentiometer type, rather than the 2 wire on/off switches found on some throttles. If your TPS is a 3 wire sensor then it will almost certainly work, but remember to calibrate it within Tuner Studio when you first plug it in.
 
 ## MAP (Manifold Pressure)
 
 ## Temperature Sensors (CLT and IAT)
-Any standard 2-wire thermistor sensor can be used for these functions. Calibration of these sensors can be performed through the Tools menu in TunerStudio. 
+Any standard 2-wire thermistor sensor can be used for these temperature functions. Calibration of these sensors can be performed through the Tools menu in TunerStudio. 
 
 Note that the V0.1 board does not have a bias resistor for the voltage divider circuit. The value for this resistor can be altered in the calibration dialog. 
 
