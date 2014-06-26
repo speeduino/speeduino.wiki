@@ -20,7 +20,7 @@ If you are using the Arduino 1.5 IDE (Or newer), there is an option available fo
 To do this, you need to edit the platform.txt file:
 * Make sure the Arduino IDE isn't running
 * Open the platform.txt file which is in the following locations:
-    * On Windows: 
+    * On Windows: c:\Program Files\Arduino\hardware\arduino\avr
     * On Mac: /Applications/Arduino/Contents/Resources/Java/hardware/arduino/avr/
     * On Linux: 
 * On the following 3 entries, change the Os to be O3:
