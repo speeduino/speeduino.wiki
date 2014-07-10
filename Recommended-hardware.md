@@ -8,6 +8,8 @@ A VR sensor can be used, however as the v0.1 board does not contain any sort of 
 TPS sensor must be of the 3 wire potentiometer type, rather than the 2 wire on/off switches found on some throttles. If your TPS is a 3 wire sensor then it will almost certainly work, but remember to calibrate it within Tuner Studio when you first plug it in.
 
 ## MAP (Manifold Pressure)
+Recommended MAP sensor is the MPX4250 from Freescale. The V0.2 board will have a built-in version of this available, however this can be added on the v0.1 board if needed.
+Other sensors can and will work just fine, but you will need to calibrate these within TunerStudio against a different set of values. 
 
 ## Temperature Sensors (CLT and IAT)
 Any standard 2-wire thermistor sensor can be used for these temperature functions. Calibration of these sensors can be performed through the Tools menu in TunerStudio. 
@@ -16,7 +18,7 @@ Note that the V0.1 board does not have a bias resistor for the voltage divider c
 
 # Outputs
 ## Injectors
-The drivers on the V0.1 
+The drivers on the V0.1 and v0.2 boards are designed to work with High-Z injectors. These are injectors whose impedance is greater than about 8 Ohms. If you are running Low-Z injectors (Below 5 Ohm) you will need to install series resistors on these to avoid damaging the board. 
 
 ## Coils
 Current versions of the Speeduino are designed to work with low (logic) level 'smart' coils only. Attaching them directly to a traditional high current (2-pin) sensor WILL cause damage to your arduino. A good run down of coil types can be found at: [http://www.msextra.com/doc/ms3/ignition.html#coils](http://www.msextra.com/doc/ms3/ignition.html#coils)
