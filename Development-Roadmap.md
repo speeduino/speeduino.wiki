@@ -1,11 +1,11 @@
 The following is a list of the in progress or planned 
 
 # High Priority items
-* **V0.2 board** - [In progress, expected completion Aug 2014](https://github.com/noisymime/speeduino/wiki/V0.2-board)
+* **V0.2 board** - [In progress, first PVT batch produced July 2014](https://github.com/noisymime/speeduino/wiki/V0.2-board)
 * **Warm up enrichment** - In progress
 * **Acceleration enrichment** - Largely complete. Need to ensure that decel and cold enrichment are handled
 * **Addition of indicators in Tuner Studio** - Not started
-* **Multi-cylinder support** - Under testing for up to 4 cylinders
+* **Multi-cylinder support** - Up to 4 cylinder batch tested successfully
 * **Closed Loop O2** - Algorithms in place but currently untested and disabled.
 
 # Other items
