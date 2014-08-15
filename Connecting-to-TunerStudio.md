@@ -6,6 +6,12 @@ Once you have the firmware compiled and uploaded to your Arduino, you're ready t
 If you haven't already, grab a copy of Tuner Studio from: [http://www.tunerstudio.com/index.php/downloads](http://www.tunerstudio.com/index.php/downloads)
 If you find Tuner Studio to be useful, please consider paying for a license. This is a fantastic program from a single developer that rivals the best tuning software in the world, it's worth the money.
 
+# *Windows Users Only*
+There is a bug in the rxtx serial library used by TunerStudio that prevents connection in Windows (OSX and Linux are fine). I am working on a more permanent fix, but in the mean time please perform the following additional steps (Make sure TunerStudio isn't running):
+* After installing TunerStudio, open the directory c:\Program Files (x86)\EFIAnalytics\TunerStudioMS\lib
+* Rename the file rxtxSerial.dll to something like rxtxSerial.dll.old
+* Copy the patched version of rxtxSerial.ddl from the speeduino\reference directory to the above TunerStudioMS\lib directory
+
 # Setting up your project
 ### Create new project
 When you first start TunerStudio, you'll need to setup a new project which contains the settings, tune, logs etc. On the start up screen, select 'Create new project'
