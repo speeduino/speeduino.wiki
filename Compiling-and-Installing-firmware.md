@@ -38,7 +38,10 @@ Once you've successfully compiled the firmware, installation on the board is tri
 Assuming all goes well, the firmware is loaded onto your board and you are right to go! You can test this by starting TunerStudio and attempting to connect. See [Connecting to TunerStudio](https://github.com/noisymime/speeduino/wiki/Connecting-to-TunerStudio) for more details
 
 # Troubleshooting
-Here are some of the issues that people have stumbled across when trying to compile the firmware and the solutions:
+Here are some of the issues that people have stumbled across when trying to compile the firmware and the solutions
+
+***
+
     scheduler.ino:317:7: error: ‘OCR4A’ was not declared in this scope 
     scheduler.ino:323:8: error: ‘TIMSK5’ was not declared in this scope 
     scheduler.ino:323:25: error: ‘OCIE4A’ was not declared in this scope 
