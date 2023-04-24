@@ -2,10 +2,10 @@
 
 The following terms are used throughout this agreement:
 
-    You - the person or legal entity including its affiliates asked to accept this agreement. An affiliate is any entity that controls or is controlled by the legal entity, or is under common control with it.
-    Project - is an umbrella term that refers to the Speeduino open source projects.
-    Contribution - any type of work that is submitted to the Project, including any modifications or additions to existing work.
-    Submitted - conveyed to a Project via a pull request, commit, issue, or any form of electronic, written, or verbal communication with the Project contributors or maintainers.
+* You - the person or legal entity including its affiliates asked to accept this agreement. An affiliate is any entity that controls or is controlled by the legal entity, or is under common control with it.
+* Project - is an umbrella term that refers to the Speeduino open source projects.
+* Contribution - any type of work that is submitted to the Project, including any modifications or additions to existing work.
+* Submitted - conveyed to a Project via a pull request, commit, issue, or any form of electronic, written, or verbal communication with the Project contributors or maintainers.
 
 ## 1. Grant of Copyright License.
 
