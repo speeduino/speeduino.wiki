@@ -1,4 +1,3 @@
-# Development Platforms
 * The primary development platform is [PlatformIO](https://platformio.org/). This is plug & play for all environments (E.g. devices builds, unit tests): it will download all dependencies & apply appropriate tool chain flags (E.g. compiler)
 * We strive for compatibility with [Arduino IDE](https://docs.arduino.cc/software/ide/), but it requires manual configuration. For a list of required libraries and compiler flags see the [CI file](https://github.com/speeduino/speeduino/blob/master/.github/workflows/pr-memory-deltas.yml).
 
