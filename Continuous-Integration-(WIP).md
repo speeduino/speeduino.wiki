@@ -12,4 +12,3 @@ Continuous Integration (CI) is implemented using GitHub Actions. At the time of 
 | Simulator Unit Tests    | Run all unit tests on SimAVR.                                                                         |      X      |        X        |
 | Upload INI              | Upload `speeduino.ini` to HyperTuner                                                                  |             |        X        |
 | Validate INI            | Run `speeduino.ini` through the HyperTuner ini validator                                              |      X      |                 |
-# Unit Test Coverage
