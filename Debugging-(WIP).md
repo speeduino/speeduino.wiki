@@ -7,7 +7,7 @@ The advantage of this approach is that it provides a device like environment; ho
 3. So we need to turn off features in order to reduce flash consumption.
 
 To debug a unit test in SimAVR, you will need to edit [`local.ini`](https://github.com/speeduino/speeduino/wiki/Development-Platforms#localini-platformio-only) as follows:
-```
+`
 ; An environment for SimAVR based debugging
 [env:megaatmega2560-Og-sim]
 ; Extend the SimAVR based unit test environment
@@ -35,6 +35,6 @@ debug_build_flags =
     -save-temps=obj -Wl,-Map,${BUILD_DIR}/output.map,--cref
 ; Turn off any conflictiing flags
 build_unflags = ${env:megaatmega2560_sim_unittest.build_unflags} -flto -funroll-loops -Os
-```
+`
 
 # Using the `native` environment
