@@ -30,7 +30,19 @@ pio test -e native_code_coverage
     * Install GCC using a 3rd party
       * `Msys2` (which installs `mingw64`) is known to work
     * `mingw64` requires additional linker flags
-      * Add a new environment to
+      * Add a new environment to [`local.ini`](https://github.com/speeduino/speeduino/wiki/Development-Platforms#localini-platformio-only):
+```
+[env:mingw64_code_coverage]
+extends = env:native_code_coverage
+build_flags =
+    ${env:native_code_coverage.build_flags} 
+    ; Required to prevent 'undefined reference' & 'too many sections' errors
+    -Wa,-mbig-obj
+```
+    * PlatformIO CLI:
+```
+pio test -e mingw64_code_coverage
+```
 
 # Coverage
 
