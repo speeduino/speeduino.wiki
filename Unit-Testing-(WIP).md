@@ -20,15 +20,17 @@ pio test -e megaatmega2560_sim_unittest
 ```
 
 * Native
-  * Available for all platforms that have GCC
-    * Linux uses your standard GCC distribution
-    * Windows requires a separate install
-      * Msys2 (which installs mingw64) is known to work
   * Linux: use the `native_code_coverage` PlatformIO environment (defined in Speeduino `platform.ini`)
+    * Install GCC using the inbuilt Linux package manager. E.g. `apt-get` 
     * PlatformIO CLI:
 ```
 pio test -e native_code_coverage
 ```
+  * Windows
+    * Install GCC using a 3rd party
+      * `Msys2` (which installs `mingw64`) is known to work
+    * `mingw64` requires additional linker flags
+      * Add a new environment to
 
 # Coverage
 
