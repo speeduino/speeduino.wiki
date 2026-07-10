@@ -7,11 +7,23 @@
   * Native (for coverage)
   * On device (AT Mega2560)
 * The `UNIT_TEST` pre-processor symbol can be used to conditionally compile code
-* The [`unit_testing.h`](https://github.com/speeduino/speeduino/blob/master/speeduino/unit_testing.h) contains helpers to simplify unit testing. E.g. use `TESTABLE_STATIC` instead of `static` to make an internally linked variable or function accessible by unit test code
+* [`unit_testing.h`](https://github.com/speeduino/speeduino/blob/master/speeduino/unit_testing.h) contains helpers to simplify unit testing. E.g. use `TESTABLE_STATIC` instead of `static` to make an internally linked variable or function accessible by unit test code
+
+## Running tests locally
 
 # Coverage
+
 ## Overview
-Libraries
+* We use the built in GCC coverage generation
+* This is difficult to run on device, since it uses instrumented code to write to local files
+* Instead we run the unit tests on the local desktop using the [PlatformIO Native](https://docs.platformio.org/en/stable//platforms/native.html) platform
+* Each test harness generates a separate set of coverage files in a test harness specific folder
+  * These will overlap. E.g. test `A` and test `B` can generate coverage files for the same source file.
+
 ## `native` environment
+### Libraries
+### Test Harness
+
 ## CI
+
 ## Reporting
