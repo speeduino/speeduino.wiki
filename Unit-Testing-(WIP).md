@@ -1,5 +1,5 @@
 # Overview
-* We use the [PlatformIO Unit Test](https://docs.platformio.org/en/latest/advanced/unit-testing/index.html) and the [Unity](https://github.com/ThrowTheSwitch/Unity) test framework.
+* We use [PlatformIO Unit Test](https://docs.platformio.org/en/latest/advanced/unit-testing/index.html) and the [Unity](https://github.com/ThrowTheSwitch/Unity) test framework.
 * Unit tests are stored in the [tests](https://github.com/speeduino/speeduino/tree/master/test) folder
 * Tests should be written to run in any environment
 * CI will run tests on:
@@ -10,6 +10,13 @@
 * [`unit_testing.h`](https://github.com/speeduino/speeduino/blob/master/speeduino/unit_testing.h) contains helpers to simplify unit testing. E.g. use `TESTABLE_STATIC` instead of `static` to make an internally linked variable or function accessible by unit test code
 
 ## Running tests locally
+Unit tests can be run locally using:
+* SimAVR
+  * Available for Linux & Windows (Mac)
+  * Use the `megaatmega2560_sim_unittest` PlatformIO environment (defined in Speeduino `platform.ini`)
+  * PlatformIO CLI
+```pio test -e megaatmega2560_sim_unittest```
+* Native
 
 # Coverage
 
