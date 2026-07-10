@@ -14,8 +14,10 @@ Unit tests can be run locally using:
 * SimAVR
   * Available for Linux & Windows (Mac)
   * Use the `megaatmega2560_sim_unittest` PlatformIO environment (defined in Speeduino `platform.ini`)
-  * PlatformIO CLI
-```pio test -e megaatmega2560_sim_unittest```
+  * PlatformIO CLI:
+```
+pio test -e megaatmega2560_sim_unittest
+```
 * Native
 
 # Coverage
