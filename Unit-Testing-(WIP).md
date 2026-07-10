@@ -39,6 +39,7 @@ build_flags =
     ; Required to prevent 'undefined reference' & 'too many sections' errors
     -Wa,-mbig-obj
 ```
+    * PlatformIO CLI:
 ```bat
 pio test -e mingw64_code_coverage
 ```
