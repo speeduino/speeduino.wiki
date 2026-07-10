@@ -15,7 +15,7 @@ Unit tests can be run locally using:
   * Available for Linux & Windows (Mac)
   * Use the `megaatmega2560_sim_unittest` PlatformIO environment (defined in Speeduino `platform.ini`)
   * PlatformIO CLI:
-```
+```cmd
 pio test -e megaatmega2560_sim_unittest
 ```
 
@@ -23,7 +23,7 @@ pio test -e megaatmega2560_sim_unittest
   * Linux: use the `native_code_coverage` PlatformIO environment (defined in Speeduino `platform.ini`)
     * Install GCC using the inbuilt Linux package manager. E.g. `apt-get` 
     * PlatformIO CLI:
-```
+```cmd
 pio test -e native_code_coverage
 ```
   * Windows
@@ -31,7 +31,7 @@ pio test -e native_code_coverage
       * `Msys2` (which installs `mingw64`) is known to work
     * `mingw64` requires additional linker flags
       * Add a new environment to [`local.ini`](https://github.com/speeduino/speeduino/wiki/Development-Platforms#localini-platformio-only):
-```
+```ini
 [env:mingw64_code_coverage]
 extends = env:native_code_coverage
 build_flags =
@@ -39,8 +39,10 @@ build_flags =
     ; Required to prevent 'undefined reference' & 'too many sections' errors
     -Wa,-mbig-obj
 ```
+
     * PlatformIO CLI:
-```
+
+```cmd
 pio test -e mingw64_code_coverage
 ```
 
