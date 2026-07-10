@@ -18,7 +18,17 @@ Unit tests can be run locally using:
 ```
 pio test -e megaatmega2560_sim_unittest
 ```
+
 * Native
+  * Available for all platforms that have GCC
+    * Linux uses your standard GCC distribution
+    * Windows requires a separate install
+      * Msys2 (which installs mingw64) is known to work
+  * Linux: use the `native_code_coverage` PlatformIO environment (defined in Speeduino `platform.ini`)
+    * PlatformIO CLI:
+```
+pio test -e native_code_coverage
+```
 
 # Coverage
 
