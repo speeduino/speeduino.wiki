@@ -68,12 +68,13 @@ The coverage environment needs to simulate enough of an Arduino environment for 
 
 ### Test Runners
 There are 2 implementations of the top level test runner:
-1. One for [hardware devices](https://github.com/speeduino/speeduino/blob/master/test/test_harness_device.h) (and simulators)
-2. One for [native builds](https://github.com/speeduino/speeduino/blob/master/test/test_harness_native.h)
-Both provide an implementation of the `TEST_HARNESS` macro; the appropriate implementation is selected at compile time via conditional compilation.
-
-See any of the test `main.cpp` files for examples of how to use this.
+* One for [hardware devices](https://github.com/speeduino/speeduino/blob/master/test/test_harness_device.h) (and simulators)
+* One for [native builds](https://github.com/speeduino/speeduino/blob/master/test/test_harness_native.h).
+  * This consumes the libraries described above to provide a simulated Arduino device environment
+* Both provide an implementation of the `TEST_HARNESS` macro; the appropriate implementation is selected at compile time via conditional compilation.
+  * See any of the test `main.cpp` files for examples of how to use this.
 
 ## CI
-
-## Reporting
+* Runs all tests under the `native_code_coverage` environment
+* Uses `gcovr` to consolidate the GCC generated coverage files
+* Uploads the resulting coverage data to the coverage reporting system (currently [Codecov.io](https://app.codecov.io/gh/speeduino/speeduino))
