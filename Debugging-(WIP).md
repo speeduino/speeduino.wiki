@@ -26,7 +26,7 @@ debug_test = test_init
 debug_build_flags =
     ; This eliminates some code to make room for debug symbols
     -D SMALL_FLASH_MODE
-    ; Only compile in a single decpder definition to make room for debug symbols.
+    ; Only compile in a single decoder definition to make room for debug symbols.
     ; Grep for more detail
     -D SMALL_FLASH_DECODER=1
     ; Improve the debug experience: turn off optimizations and build in debug symbols 
