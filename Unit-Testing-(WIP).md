@@ -2,6 +2,7 @@
 * We use [PlatformIO Unit Test](https://docs.platformio.org/en/latest/advanced/unit-testing/index.html) and the [Unity](https://github.com/ThrowTheSwitch/Unity) test framework.
 * Unit tests are stored in the [tests](https://github.com/speeduino/speeduino/tree/master/test) folder
 * Tests should be written to run in any environment
+* Tests should follow standard best practices. E.g. [FIRST](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices#characteristics-of-good-unit-tests).
 * CI will run tests on:
   * SimAVR
   * Native (for coverage)
@@ -40,10 +41,7 @@ build_flags =
     -Wa,-mbig-obj
 ```
 
-
     * PlatformIO CLI:
-
-
 ```bat
 pio test -e mingw64_code_coverage
 ```
@@ -52,14 +50,29 @@ pio test -e mingw64_code_coverage
 
 ## Overview
 * We use the built in GCC coverage generation
-* This is difficult to run on device, since it uses instrumented code to write to local files
+* This is difficult to run on device, since it uses instrumented code (which uses flash) to write to local files (typically not available)
 * Instead we run the unit tests on the local desktop using the [PlatformIO Native](https://docs.platformio.org/en/stable//platforms/native.html) platform
+  * Note that the test code and the code being tested are unmodified; only the environment they run *within* changes
 * Each test harness generates a separate set of coverage files in a test harness specific folder
   * These will overlap. E.g. test `A` and test `B` can generate coverage files for the same source file.
 
-## `native` environment
+## The `native_code_coverage` environment
+`native_code_coverage` is the stock Speeduino coverage environment (see `platform.ini`)
+
 ### Libraries
-### Test Harness
+The coverage environment needs to simulate enough of an Arduino environment for the tests to run without error:
+* The [ArduinoNativeFake](https://github.com/adbancroft/ArduinoNativeFake) library does most of the heavy lifting
+* A [custom library](https://github.com/speeduino/speeduino/tree/master/lib/ArduinoFake) fills in the other missing pieces:
+  * AT Mega2560 wiring
+  * A pre-emptive timer class that the native "board" implementation consumes
+
+### Test Runners
+There are 2 implementations of the top level test runner:
+1. One for [hardware devices](https://github.com/speeduino/speeduino/blob/master/test/test_harness_device.h) (and simulators)
+2. One for [native builds](https://github.com/speeduino/speeduino/blob/master/test/test_harness_native.h)
+Both provide an implementation of the `TEST_HARNESS` macro; the appropriate implementation is selected at compile time via conditional compilation.
+
+See any of the test `main.cpp` files for examples of how to use this.
 
 ## CI
 
