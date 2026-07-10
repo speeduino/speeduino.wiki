@@ -8,7 +8,7 @@ The advantage of this approach is that it provides a device like environment; ho
 
 To debug a unit test in SimAVR, you will need to edit [`local.ini`](https://github.com/speeduino/speeduino/wiki/Development-Platforms#localini-platformio-only) as follows:
 
-```
+```ini
 ; An environment for SimAVR based debugging
 [env:megaatmega2560-Og-sim]
 ; Extend the pre-existing SimAVR based unit test environment
