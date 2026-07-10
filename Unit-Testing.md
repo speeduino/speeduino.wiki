@@ -56,9 +56,6 @@ pio test -e mingw64_code_coverage
 * Each test harness generates a separate set of coverage files in a test harness specific folder
   * These will overlap. E.g. test `A` and test `B` can generate coverage files for the same source file.
 
-## The `native_code_coverage` environment
-`native_code_coverage` is the stock Speeduino coverage environment (see `platform.ini`)
-
 ### Libraries
 The coverage environment needs to simulate enough of an Arduino environment for the tests to run without error:
 * The [ArduinoNativeFake](https://github.com/adbancroft/ArduinoNativeFake) library does most of the heavy lifting
