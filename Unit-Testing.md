@@ -70,9 +70,11 @@ There are 2 implementations of the top level test runner:
 The CI coverage YAML is designed to be run locally using [ACT](https://github.com/nektos/act). When run with `act`:
 1. It will **not** upload coverage data to the coverage reporting system.
 2. It will publish code coverage, in multiple formats, to the folder set by the `--artifact-server-path` parameter
+
 You can set variables to control the code coverage behavior:
 * `NO_MULTI_CHANNEL`. Set to 1 to only run tests using 8 injection and 8 ignition channels - useful to speed up the run
 * `PIO_CMD_PARAM`. Passed as is to the `pio test` command - also useful to speed up the run by limiting the test harnesses to run.
+
 Example `act` command lines:
 * `act push -W .\.github\workflows\code-coverage.yml --artifact-server-path .pio --use-new-action-cache`
   * Run everythingL: mimics the CI run
