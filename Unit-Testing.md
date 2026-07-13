@@ -77,7 +77,7 @@ You can set variables to control the code coverage behavior:
 
 Example `act` command lines:
 * `act push -W .\.github\workflows\code-coverage.yml --artifact-server-path .pio --use-new-action-cache`
-  * Run everythingL: mimics the CI run
+  * Run everything: mimics the CI run, publishing the code coverage results to the `.pio` folder
 * `act push -W .\.github\workflows\code-coverage.yml --artifact-server-path .pio --use-new-action-cache --var "NO_MULTI_CHANNEL=1" --var "PIO_CMD_PARAMS=--filter test_aux"`
-  * Run the `test_aux` test harness using an 8x8 channel configuration *only*
+  * Run the `test_aux` test harness using an 8x8 channel configuration *only*, publishing the code coverage results to the `.pio` folder
 
