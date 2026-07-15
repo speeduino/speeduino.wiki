@@ -1,4 +1,4 @@
-Outside of device based debugging, the simplest way to debug is via unit tests. There are 2 straightforward ways to debugging a unit test:
+Outside of device based debugging, the simplest way to debug is via unit tests. Below are 2 methods to debug unit tests:
 
 # Using `SimAVR`. 
 The advantage of this approach is that it provides a device like environment; however, it is more restrictive:
@@ -40,3 +40,12 @@ build_unflags = ${env:megaatmega2560_sim_unittest.build_unflags} -flto -funroll-
 You should now swap to the new environment (`megaatmega2560-Og-sim` in the example above), begin debugging (`F5` in VSCode) and the debugger will break at the first line of the chosen test harness (the `debug_test` setting, `test_init` in the example above).
 
 # Using the `native` environment
+The `native` environment and it's derivatives are described [here](https://github.com/speeduino/speeduino/wiki/Unit-Testing#running-tests-locally). It is more versatile than `SimAVR` (E.g. the default is 8 injectors and 8 coils) and the same environment can be used for full featured testing *and* debugging.
+
+You will still need to edit the environment in `local.ini` to set which test to debug (the `debug_test` setting). E.g.
+```ini
+; An environment for native-like debugging of unit tests
+[env:native_code_coverage_debug]
+extends = env:native_code_coverage
+debug_test = test_aux
+```
