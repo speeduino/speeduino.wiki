@@ -32,3 +32,4 @@ C4Context
 ```
 
 # Components
+<img width="1442" height="904" alt="Speeduino Container Diagram" src="https://github.com/user-attachments/assets/deac4178-6504-42a0-b3a3-fe6c567524b8" />
