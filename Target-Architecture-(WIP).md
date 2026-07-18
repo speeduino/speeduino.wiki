@@ -1,5 +1,5 @@
 # Overview
-This document uses the [C4 Model[https://c4model.com/) terminology & diagram style.
+This document uses the [C4 Model](https://c4model.com/) terminology & diagram style.
 
 # Context
 ![Context](images/Firmware-Context.drawio.svg)
